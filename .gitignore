@@ -29,6 +29,10 @@ wheels/
 
 # Output files (will be generated when notebooks run)
 *.png
+!ConfusionMatrixes.png
+!ROCCurves.png
+!auc_sensitivity_comparison.png
+!featureImportance.png
 *.csv
 !TCGA_BRCA_master_dataset_cleaned.csv
 
